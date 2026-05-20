@@ -1,20 +1,16 @@
 import { Link, NavLink } from "react-router-dom";
-import { Phone, MessageCircle, Menu, X, Sparkles } from "lucide-react";
+import { Phone, MessageCircle, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { SITE, navLinks } from "@/lib/site";
 import { cn } from "@/lib/utils";
+import { Logo } from "@/components/site/Logo";
 
 export function Header() {
   const [open, setOpen] = useState(false);
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border bg-background/95 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-        <Link to="/" className="flex items-center gap-2 font-bold text-primary-dark">
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <Sparkles className="h-5 w-5" />
-          </span>
-          <span className="text-lg leading-tight">{SITE.nameShort}</span>
-        </Link>
+      <div className="mx-auto flex h-24 max-w-7xl items-center justify-between px-4 sm:h-28">
+        <Logo />
         <nav className="hidden items-center gap-1 lg:flex">
           {navLinks.map((l) => (
             <NavLink

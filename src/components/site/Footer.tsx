@@ -1,13 +1,14 @@
 import { Link } from "react-router-dom";
 import { Phone, MessageCircle, MapPin, Mail } from "lucide-react";
 import { SITE, services, areas } from "@/lib/site";
+import { Logo } from "@/components/site/Logo";
 
 export function Footer() {
   return (
     <footer className="mt-20 border-t border-border bg-primary-soft/50">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <h3 className="mb-3 text-lg font-bold text-primary-dark">{SITE.name}</h3>
+          <Logo link={false} className="mb-4" imgClassName="h-24 max-w-[420px] sm:h-28 sm:max-w-[500px] md:h-32 md:max-w-[560px]" />
           <p className="text-sm leading-7 text-muted-foreground">
             شركة متخصصة في تقديم خدمات التنظيف الاحترافية للمنازل والمكاتب والفلل في الشارقة ودبي وعجمان،
             باستخدام أحدث المعدات وفريق عمل مدرب على أعلى مستوى.

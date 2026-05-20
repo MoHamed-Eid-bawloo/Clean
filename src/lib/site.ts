@@ -1,7 +1,7 @@
 export const SITE = {
   name: "شركة المنزل اللامع",
   nameShort: "المنزل اللامع",
-  brandEn: "Bright Home Cleaning",
+  brandEn: "ML Cleaning Company",
   phone: "0509800915",
   phoneIntl: "+971509800915",
   whatsappUrl: "https://wa.me/971509800915",
